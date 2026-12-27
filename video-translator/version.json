@@ -1,1 +1,1 @@
-{"versionCode":15,"versionName":"3.1","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"字幕太少修正：放寬幻聽過濾、雲端每段60秒、狀態列顯示辨識/保留句數。"}
+{"versionCode": 16, "versionName": "3.2", "apkUrl": "https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk", "notes": "雲端字庫同步：開影片自動抓 Muse 翻好的字幕載入，封面徽章與字庫清單合併雲端；下排加複製網址按鈕，貼給 Muse 排隊翻譯。"}
