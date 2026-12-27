@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-28T02:46:05+08:00",
+ "updatedAt": "2026-12-28T02:53:47+08:00",
  "items": [
   {
    "code": "SNOS-496",
    "title": "SNOS-496",
-   "processedMs": 600000,
-   "totalMs": 0,
-   "cueCount": 202,
-   "updatedAt": "2026-12-28T02:07:45+08:00",
+   "processedMs": 1200000,
+   "totalMs": 6943417,
+   "cueCount": 243,
+   "updatedAt": "2026-12-28T02:53:37+08:00",
    "file": "SNOS-496.json"
   },
   {
