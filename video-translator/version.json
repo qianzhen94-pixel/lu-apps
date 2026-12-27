@@ -1,1 +1,1 @@
-{"versionCode":12,"versionName":"2.8","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"字幕可以用手指拖曳移動位置，長按字幕回到預設位置；字幕條不再整條滿版擋畫面；底部廣告橫幅加強攔截。"}
+{"versionCode":13,"versionName":"2.9","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"新增 Groq 雲端字幕：主畫面與網站模式可切換雲端/本機，貼上自己的 Groq 鑰匙後聲音送雲端大模型辨識，手機不熱、字幕較準；額度用完自動切回本機。"}
