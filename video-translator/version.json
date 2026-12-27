@@ -1,1 +1,1 @@
-{"versionCode":13,"versionName":"2.9","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"新增 Groq 雲端字幕：主畫面與網站模式可切換雲端/本機，貼上自己的 Groq 鑰匙後聲音送雲端大模型辨識，手機不熱、字幕較準；額度用完自動切回本機。"}
+{"versionCode":14,"versionName":"3.0","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"雲端字幕品質修正：辨識改 Whisper large-v3、語言預設日文、翻譯改雲端大模型整段翻繁中、幻聽過濾加強；新增字庫清單、列表封面字幕徽章、更新歷程與新圖示。"}
