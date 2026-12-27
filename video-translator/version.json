@@ -1,1 +1,1 @@
-{"versionCode":18,"versionName":"3.4","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"封面徽章回歸只貼封面、離開影片頁清字幕浮層、底部直播廣告加強移除、字幕提前延後列常駐。"}
+{"versionCode":19,"versionName":"3.5","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"字幕偏移上限放寬到提前/延後 5 秒（每次 0.5 秒），字幕慢比較多也跟得上。"}
