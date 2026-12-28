@@ -1,1 +1,1 @@
-{"versionCode":19,"versionName":"2.8","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/youtube-bigbutton/youtube-bigbutton.apk","notes":"黏性換原生分割：往下滑原影片縮上方續播、下方滑推薦，點推薦切換，失敗自動還原全屏；CC預設關維持"}
+{"versionCode":20,"versionName":"2.9","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/youtube-bigbutton/youtube-bigbutton.apk","notes":"滑動縮小再修：小窗真的縮小62%寬固定右上、觸發門檻降低、黏性重置為開、自檢放寬重試不永久關、狀態列診斷"}
