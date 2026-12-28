@@ -1,1 +1,1 @@
-{"versionCode":19,"versionName":"3.5","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"字幕偏移上限放寬到提前/延後 5 秒（每次 0.5 秒），字幕慢比較多也跟得上。"}
+{"versionCode":20,"versionName":"3.6","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"字庫列表加封面與標題：每部顯示封面縮圖、標題、番號與字幕句數，點了開片。"}
