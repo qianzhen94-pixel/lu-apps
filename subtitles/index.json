@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T17:30:52+08:00",
+ "updatedAt": "2026-12-28T10:54:46.998088+00:00",
  "items": [
   {
    "code": "SNOS-496",
@@ -459,6 +459,78 @@
    "updatedAt": "2026-12-28T17:18:59+08:00",
    "file": "FC2-PPV-4787780.json",
    "cover": "https://icdn.123av.me/img2/s500/6c/fc2-ppv-4787780/cover.jpg?6b2aa1b0"
+  },
+  {
+   "code": "FC2-PPV-4793109",
+   "title": "FC2-PPV-4793109",
+   "processedMs": 1200000,
+   "totalMs": 5774000,
+   "cueCount": 276,
+   "updatedAt": "2026-12-28T18:08:07+08:00",
+   "file": "FC2-PPV-4793109.json"
+  },
+  {
+   "code": "FC2-PPV-4983449",
+   "title": "FC2-PPV-4983449",
+   "processedMs": 1200000,
+   "totalMs": 3763542,
+   "cueCount": 34,
+   "updatedAt": "2026-12-28T18:10:35+08:00",
+   "file": "FC2-PPV-4983449.json"
+  },
+  {
+   "code": "FC2-PPV-4938589",
+   "title": "FC2-PPV-4938589",
+   "processedMs": 1200000,
+   "totalMs": 5440458,
+   "cueCount": 112,
+   "updatedAt": "2026-12-28T18:16:05+08:00",
+   "file": "FC2-PPV-4938589.json"
+  },
+  {
+   "code": "FC2-PPV-4611755",
+   "title": "FC2-PPV-4611755",
+   "processedMs": 1200000,
+   "totalMs": 1705067,
+   "cueCount": 114,
+   "updatedAt": "2026-12-28T18:32:12+08:00",
+   "file": "FC2-PPV-4611755.json"
+  },
+  {
+   "code": "FC2-PPV-4826453",
+   "title": "FC2-PPV-4826453",
+   "processedMs": 1200000,
+   "totalMs": 1559750,
+   "cueCount": 173,
+   "updatedAt": "2026-12-28T18:34:52+08:00",
+   "file": "FC2-PPV-4826453.json"
+  },
+  {
+   "code": "FC2-PPV-4674000",
+   "title": "FC2-PPV-4674000",
+   "processedMs": 1200000,
+   "totalMs": 4776000,
+   "cueCount": 238,
+   "updatedAt": "2026-12-28T18:43:30+08:00",
+   "file": "FC2-PPV-4674000.json"
+  },
+  {
+   "code": "FC2-PPV-4874588",
+   "title": "FC2-PPV-4874588",
+   "processedMs": 1200000,
+   "totalMs": 4750292,
+   "cueCount": 212,
+   "updatedAt": "2026-12-28T18:53:13+08:00",
+   "file": "FC2-PPV-4874588.json"
+  },
+  {
+   "code": "FC2-PPV-4722120",
+   "title": "FC2-PPV-4722120",
+   "processedMs": 1200000,
+   "totalMs": 2970750,
+   "cueCount": 100,
+   "updatedAt": "2026-12-28T18:54:35+08:00",
+   "file": "FC2-PPV-4722120.json"
   }
  ]
 }
