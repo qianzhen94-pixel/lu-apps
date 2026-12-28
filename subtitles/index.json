@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T07:00:46+08:00",
+ "updatedAt": "2026-12-28T08:56:54+08:00",
  "items": [
   {
    "code": "SNOS-496",
@@ -171,6 +171,33 @@
    "cueCount": 1,
    "updatedAt": "2026-12-28T07:00:40+08:00",
    "file": "FC2-PPV-2409461.json"
+  },
+  {
+   "code": "FC2-PPV-643399",
+   "title": "FC2-PPV-643399",
+   "processedMs": 1200000,
+   "totalMs": 4050112,
+   "cueCount": 36,
+   "updatedAt": "2026-12-28T08:56:41+08:00",
+   "file": "FC2-PPV-643399.json"
+  },
+  {
+   "code": "FC2-PPV-1821397",
+   "title": "FC2-PPV-1821397",
+   "processedMs": 1200000,
+   "totalMs": 3443167,
+   "cueCount": 0,
+   "updatedAt": "2026-12-28T08:56:41+08:00",
+   "file": "FC2-PPV-1821397.json"
+  },
+  {
+   "code": "FC2-PPV-4380700",
+   "title": "FC2-PPV-4380700",
+   "processedMs": 1200000,
+   "totalMs": 6081019,
+   "cueCount": 63,
+   "updatedAt": "2026-12-28T08:56:41+08:00",
+   "file": "FC2-PPV-4380700.json"
   }
  ]
 }
