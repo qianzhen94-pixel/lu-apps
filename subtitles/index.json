@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T10:52:36+08:00",
+ "updatedAt": "2026-12-28T15:55:04+08:00",
  "items": [
   {
    "code": "SNOS-496",
@@ -270,6 +270,78 @@
    "cueCount": 163,
    "updatedAt": "2026-12-28T10:52:29+08:00",
    "file": "FC2-PPV-4574689.json"
+  },
+  {
+   "code": "FC2-PPV-4543418",
+   "title": "FC2-PPV-4543418",
+   "processedMs": 1200000,
+   "totalMs": 3704471,
+   "cueCount": 136,
+   "updatedAt": "2026-12-28T15:32:40+08:00",
+   "file": "FC2-PPV-4543418.json"
+  },
+  {
+   "code": "FC2-PPV-4932745",
+   "title": "FC2-PPV-4932745",
+   "processedMs": 1200000,
+   "totalMs": 4148167,
+   "cueCount": 192,
+   "updatedAt": "2026-12-28T15:42:38+08:00",
+   "file": "FC2-PPV-4932745.json"
+  },
+  {
+   "code": "FC2-PPV-4916476",
+   "title": "FC2-PPV-4916476",
+   "processedMs": 1200000,
+   "totalMs": 4146458,
+   "cueCount": 94,
+   "updatedAt": "2026-12-28T15:20:13+08:00",
+   "file": "FC2-PPV-4916476.json"
+  },
+  {
+   "code": "FC2-PPV-4892165",
+   "title": "FC2-PPV-4892165",
+   "processedMs": 1200000,
+   "totalMs": 2382875,
+   "cueCount": 22,
+   "updatedAt": "2026-12-28T15:13:25+08:00",
+   "file": "FC2-PPV-4892165.json"
+  },
+  {
+   "code": "FC2-PPV-4816654",
+   "title": "FC2-PPV-4816654",
+   "processedMs": 1200000,
+   "totalMs": 3942375,
+   "cueCount": 203,
+   "updatedAt": "2026-12-28T15:54:13+08:00",
+   "file": "FC2-PPV-4816654.json"
+  },
+  {
+   "code": "FC2-PPV-4772054",
+   "title": "FC2-PPV-4772054",
+   "processedMs": 1200000,
+   "totalMs": 3744167,
+   "cueCount": 311,
+   "updatedAt": "2026-12-28T15:54:38+08:00",
+   "file": "FC2-PPV-4772054.json"
+  },
+  {
+   "code": "FC2-PPV-4575041",
+   "title": "FC2-PPV-4575041",
+   "processedMs": 1200000,
+   "totalMs": 4157500,
+   "cueCount": 246,
+   "updatedAt": "2026-12-28T15:54:15+08:00",
+   "file": "FC2-PPV-4575041.json"
+  },
+  {
+   "code": "FC2-PPV-4820872",
+   "title": "FC2-PPV-4820872",
+   "processedMs": 1200000,
+   "totalMs": 3641875,
+   "cueCount": 157,
+   "updatedAt": "2026-12-28T15:49:25+08:00",
+   "file": "FC2-PPV-4820872.json"
   }
  ]
 }
