@@ -1,1 +1,1 @@
-{"versionCode":22,"versionName":"3.8","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"精準字幕有記號：大模型精翻的片封面徽章顯示★精準，字庫列表也有★，一眼分得出來。"}
+{"versionCode":23,"versionName":"3.9","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"修 ★精準記號沒顯示：雲端字庫清單強制刷新不再用舊快取，封面徽章更新為「★精準 字幕41%」，精準記號存入本機字庫。"}
