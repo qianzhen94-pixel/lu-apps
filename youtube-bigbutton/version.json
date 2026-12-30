@@ -1,1 +1,1 @@
-{"versionCode":22,"versionName":"3.1","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/youtube-bigbutton/youtube-bigbutton.apk","notes":"大按鈕列加離開鈕：一按停播直接回列表剛才的位置，不用按上一頁；小窗/滑動縮小/全螢幕也有效"}
+{"versionCode":23,"versionName":"3.2","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/youtube-bigbutton/youtube-bigbutton.apk","notes":"v3.2 減法版，只保播放順：自動捲動縮小（黏性）改預設關閉（雙開畫面是當機主因，想用再到上方工具列開「黏性」）；拿掉小窗按鈕與診斷字；背景掃描降頻、輕量模式開啟。保留擋廣告、大按鈕、上一頁/離開、CC預設關。更新後請播一支影片往下滑看推薦，確認是否還卡/當機。"}
