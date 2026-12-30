@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:47:54+08:00",
+ "updatedAt": "2026-12-30T18:32:46+08:00",
  "items": [
   {
    "code": "SNOS-496",
@@ -1656,9 +1656,10 @@
    "cover": "https://icdn.123av.me/img2/s500/d9/fc2-ppv-4961807/cover.jpg?6b31a3ce",
    "processedMs": 1200000,
    "totalMs": 2898958,
-   "cueCount": 438,
-   "updatedAt": "2026-12-29T11:44:31+08:00",
-   "file": "FC2-PPV-4961807.json"
+   "cueCount": 352,
+   "updatedAt": "2026-12-30T18:32:46+08:00",
+   "file": "FC2-PPV-4961807.json",
+   "quality": "precise"
   },
   {
    "code": "FC2-PPV-4722238",
