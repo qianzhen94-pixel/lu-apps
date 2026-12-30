@@ -1,1 +1,1 @@
-{"versionCode":20,"versionName":"2.9","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/youtube-bigbutton/youtube-bigbutton.apk","notes":"滑動縮小再修：小窗真的縮小62%寬固定右上、觸發門檻降低、黏性重置為開、自檢放寬重試不永久關、狀態列診斷"}
+{"versionCode":21,"versionName":"3.0","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/youtube-bigbutton/youtube-bigbutton.apk","notes":"修捲動縮小當機：下方推薦頁不載影片串流、不自動播放、延遲載入，只剩上方小窗在播"}
