@@ -1,1 +1,1 @@
-{"versionCode":28,"versionName":"4.4","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"字庫新增播放量排序（最新／最舊／播放量循環切換，列表顯示播放量）；修無碼片（CARIBBEANCOM、1PONDO、PACOPACOMAMA、10MUSUME）番號辨識，開片自動載入字庫字幕。"}
+{"versionCode":29,"versionName":"4.5","apkUrl":"https://raw.githubusercontent.com/qianzhen94-pixel/lu-apps/main/video-translator/video-translator.apk","notes":"修播放量排序（清單抓最新版、播放量高到低、缺值最後）與無碼點入404（1PONDO網址改pondo-…，開片字幕自動載入）。"}
